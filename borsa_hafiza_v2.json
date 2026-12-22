@@ -40,8 +40,8 @@
             "BIENY.IS": {
                 "zaman": 1797932634.7108185,
                 "ilk_fiyat": 12.460000038146973,
-                "son_fiyat": 12.399999618530273,
-                "tekrar_sayisi": 3
+                "son_fiyat": 12.369999885559082,
+                "tekrar_sayisi": 4
             }
         },
         "kartal_1s": {},
@@ -493,8 +493,8 @@
             "BRLSM.IS": {
                 "zaman": 1797404718.280575,
                 "ilk_fiyat": 8.25,
-                "son_fiyat": 8.789999961853027,
-                "tekrar_sayisi": 10
+                "son_fiyat": 8.739999771118164,
+                "tekrar_sayisi": 11
             },
             "CUSAN.IS": {
                 "zaman": 1797404718.280575,
@@ -553,8 +553,8 @@
             "AYGAZ.IS": {
                 "zaman": 1797498564.807584,
                 "ilk_fiyat": 236.8000030517578,
-                "son_fiyat": 245.39999389648438,
-                "tekrar_sayisi": 5
+                "son_fiyat": 244.5,
+                "tekrar_sayisi": 6
             },
             "CCOLA.IS": {
                 "zaman": 1797498564.807584,
@@ -667,8 +667,8 @@
             "ASELS.IS": {
                 "zaman": 1797847147.0642679,
                 "ilk_fiyat": 358.25,
-                "son_fiyat": 361.0,
-                "tekrar_sayisi": 4
+                "son_fiyat": 360.25,
+                "tekrar_sayisi": 5
             },
             "ATATP.IS": {
                 "zaman": 1797847147.0642679,
@@ -721,8 +721,8 @@
             "FLAP.IS": {
                 "zaman": 1797847147.0642679,
                 "ilk_fiyat": 2.880000114440918,
-                "son_fiyat": 2.9100000858306885,
-                "tekrar_sayisi": 7
+                "son_fiyat": 2.880000114440918,
+                "tekrar_sayisi": 8
             },
             "FROTO.IS": {
                 "zaman": 1797847147.0642679,
@@ -853,8 +853,8 @@
             "DOHOL.IS": {
                 "zaman": 1797884224.7832522,
                 "ilk_fiyat": 18.049999237060547,
-                "son_fiyat": 18.15999984741211,
-                "tekrar_sayisi": 5
+                "son_fiyat": 18.18000030517578,
+                "tekrar_sayisi": 6
             },
             "EGSER.IS": {
                 "zaman": 1797884224.7832522,
@@ -884,7 +884,7 @@
                 "zaman": 1797925365.1595466,
                 "ilk_fiyat": 7.71999979019165,
                 "son_fiyat": 7.71999979019165,
-                "tekrar_sayisi": 9
+                "tekrar_sayisi": 10
             },
             "BVSAN.IS": {
                 "zaman": 1797925365.1595466,
@@ -895,14 +895,14 @@
             "CLEBI.IS": {
                 "zaman": 1797925365.1595466,
                 "ilk_fiyat": 1337.0,
-                "son_fiyat": 1311.0,
-                "tekrar_sayisi": 2
+                "son_fiyat": 1309.0,
+                "tekrar_sayisi": 3
             },
             "RTALB.IS": {
                 "zaman": 1797925365.1595466,
                 "ilk_fiyat": 2.869999885559082,
                 "son_fiyat": 2.869999885559082,
-                "tekrar_sayisi": 9
+                "tekrar_sayisi": 10
             },
             "TDGYO.IS": {
                 "zaman": 1797925365.1595466,
@@ -919,14 +919,14 @@
             "FRIGO.IS": {
                 "zaman": 1797927032.8278296,
                 "ilk_fiyat": 2.0199999809265137,
-                "son_fiyat": 1.9800000190734863,
-                "tekrar_sayisi": 8
+                "son_fiyat": 1.9700000286102295,
+                "tekrar_sayisi": 9
             },
             "ENERY.IS": {
                 "zaman": 1797927729.5044987,
                 "ilk_fiyat": 16.06999969482422,
-                "son_fiyat": 16.149999618530273,
-                "tekrar_sayisi": 7
+                "son_fiyat": 16.170000076293945,
+                "tekrar_sayisi": 8
             },
             "VKFYO.IS": {
                 "zaman": 1797928752.732871,
@@ -1607,7 +1607,13 @@
             "TUPRS.IS": {
                 "zaman": 1797933317.0697029,
                 "ilk_fiyat": 352.75,
-                "son_fiyat": 352.75,
+                "son_fiyat": 352.0,
+                "tekrar_sayisi": 2
+            },
+            "KLSYN.IS": {
+                "zaman": 1797934161.5199049,
+                "ilk_fiyat": 14.770000457763672,
+                "son_fiyat": 14.770000457763672,
                 "tekrar_sayisi": 1
             }
         }
